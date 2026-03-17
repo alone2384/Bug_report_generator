@@ -1,0 +1,13 @@
+{
+  "name": "bug-report-system",
+  "version": "1.0.0",
+  "description": "MERN Stack Bug Report System",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
